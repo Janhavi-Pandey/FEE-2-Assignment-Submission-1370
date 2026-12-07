@@ -13,6 +13,8 @@ This repo showcases multiple mini web projects built using **HTML, CSS, JavaScri
 | 🎨 **MEME.html** | A fun meme generator using APIs and dynamic DOM updates. | HTML, CSS, JS |
 | 💼 **portfolio.html** | My personal portfolio page showcasing skills and projects. | HTML, CSS |
 | ⚛️ **project1 (React Counter App, Product Card, Dark and Light Mode Toggle)** | A React-based project collection featuring a counter app, reusable product card component, and theme toggle functionality. | React, Vite, CSS |
+| 🐙 **GitHub Dashboard Clone** | A responsive React-based recreation of the GitHub dashboard featuring navigation, repository listings, Copilot-inspired prompt interface, pull requests, and issues sections. | React, Vite, JavaScript, CSS, Lucide React |
+
 
 ---
 
