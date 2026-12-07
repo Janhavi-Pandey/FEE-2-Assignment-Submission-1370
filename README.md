@@ -25,7 +25,10 @@ This repo showcases multiple mini web projects built using **HTML, CSS, JavaScri
 - Organized folder structure for easy navigation 🗂️  
 
 ---
+## Deployed
+- github dahboard clone : https://fee-2-assignment-submission-1370-gi.vercel.app/
 
+--
 ## 🛠️ How to Run Locally
 
 1. Clone the repository:
